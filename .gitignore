@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Raw / processed data
+02_raw_data/
+03_정제데이터/
+08_logs/
+
+# CSV / temporary data
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+*.ipynb_checkpoints/
